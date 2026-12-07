@@ -4,6 +4,7 @@ chrome.runtime.onInstalled.addListener(()=>chrome.storage.local.setAccessLevel({
 chrome.runtime.onMessage.addListener((message,sender,reply)=>{
  const host=(()=>{try{return new URL(sender.url).hostname;}catch{return '';}})();
  if(!['chatgpt.com','claude.ai','gemini.google.com'].includes(host))return;
+ if(message.type==='active'){chrome.tabs.query({active:true,lastFocusedWindow:true}).then(tabs=>reply({ok:true,active:tabs.some(tab=>tab.id===sender.tab?.id)})).catch(()=>reply({ok:false,active:false}));return true;}
  if(message.type==='identify'){reply({ok:true,tabId:sender.tab?.id});return;}
  if(!['load','save','delete'].includes(message.type)||typeof message.key!=='string')return;
  let url;try{url=new URL(message.key);}catch{return;}if(url.hostname!==host)return;

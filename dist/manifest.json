@@ -1,1 +1,43 @@
-{"manifest_version":3,"name":"Branch Tree · 分支树","version":"0.1.0","description":"Keep your choices visible while exploring ideas with AI. Local only, no AI API.","permissions":["storage"],"background":{"service_worker":"background.js"},"action":{"default_title":"Open Branch Tree"},"content_scripts":[{"matches":["https://chatgpt.com/*","https://claude.ai/*","https://gemini.google.com/*"],"js":["tokens.js","core.js","adapters/base.js","adapters/chatgpt.js","adapters/claude.js","adapters/gemini.js","ui.js"],"run_at":"document_idle"}],"content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; connect-src 'none'"},"icons":{"16":"icons/16.png","48":"icons/48.png","128":"icons/128.png"}}
+{
+  "manifest_version": 3,
+  "name": "Branch Tree · 分支树",
+  "version": "0.2.0",
+  "description": "Local candidate branches and exact message highlights for the current AI conversation.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Branch record"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "tokens.js",
+        "core.js",
+        "adapters/base.js",
+        "adapters/chatgpt.js",
+        "adapters/claude.js",
+        "adapters/gemini.js",
+        "auto.js",
+        "ui.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

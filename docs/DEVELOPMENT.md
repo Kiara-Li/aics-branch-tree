@@ -39,4 +39,22 @@ Whether this record helps a student's next creative decision, and whether mainta
 
 Kiara requested functional labels and removal of promotional copy. Removed the tagline and replaced the headline with “Branch record / 分支记录”. Replaced “Bring outline” with “Attach outline” and “Unsure” with “Review directions”; made the unset source and keep-for-later states explicit. The root placeholder now describes the action available. Existing browser checks passed after the wording changes, and screenshots were regenerated.
 
-The layout remains the existing opaque drawer for this review. A less intrusive, partly transparent layer is a requested direction, not a completed redesign. Installation into the daily Chrome profile awaits the local-extension permission confirmation.
+The 0.1.0 wording-only review used the opaque drawer. Version 0.2.0 below replaces it; the installed Kiara Chrome extension has since been reloaded from this repository.
+
+
+## 0.2.0 — automatic recording, December 7, 2026
+
+- Added current-tab local extraction from loaded user/assistant messages; headings, bold phrases, lists and exact local sentence/token excerpts. Candidates remain undecided, and message author never automatically becomes idea source.
+- Automatic first-turn backfill and root version; stable-text waiting, provider streaming guards, message fingerprints, exact character anchors, repeated-text disambiguation and reload deduplication.
+- An explicit “Continue from here” checkbox sets the next-message parent. Existing and unselected paths remain. No acceptance inference from “OK”.
+- Source highlights open and center their node; nodes find their exact excerpt inside the website's scroll container. Changed/unavailable originals are reported.
+- Replaced the large opaque drawer with a compact frosted surface, opaque cards and two-column grid layout; collapse/resize and composer-aware height.
+- Persistent pause/resume; deletion pauses re-creation. Updated privacy text to describe automatic reads and stored excerpts/fingerprints. No network/model API or automatic extra messages.
+- Added targeted extraction/revision/deletion tests and fixture browser cases for automatic recording, SPA timing, streaming, inactive tabs and provider adapters.
+- Production check found that page visibility and old ChatGPT message selectors needed more explicit handling; added an active-tab ID gate, recording-status text and additional role/container/author-heading selectors. See screenshot notes for observed limits.
+
+This revision used one agent. No thesis, papers or synced source files were changed. Screenshots are recorded in `SCREENSHOTS.md`; fixture checks are technical evidence, not participant outcomes.
+
+Live GPT correction: its accessible author headings include extra hidden author text (e.g. “你说：你”), and old conversations can remain cached in the DOM. Match role-heading prefixes, require rendered headings, and reject hidden/inert containers. Added a regression fixture containing both an inactive cached conversation and the current conversation. The installed GPT test conversation subsequently populated automatically; screenshot 04 records that observation.
+
+Conversation scope confirmed by Kiara: “New chat” means a separate record, returning to an old chat restores it, and the same chat in multiple tabs shares its record. The UI clears the old workspace while switching, labels the current conversation, and refreshes the shared saved version on return.

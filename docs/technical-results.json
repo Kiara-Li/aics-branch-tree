@@ -1,127 +1,155 @@
 {
-  "at": "2026-12-07T21:37:35.707Z",
+  "at": "2026-12-07T22:29:49.007Z",
   "tests": [
     {
-      "name": "chatgpt: actual extension injection, selection pin and editable drawer",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: first user plus four AI directions recorded automatically",
+      "status": "passed"
     },
     {
-      "name": "chatgpt: preview and insert-only draft never sends",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: exact LLM anchor, undecided candidates and no authorship inference",
+      "status": "passed"
     },
     {
-      "name": "chatgpt: local storage survives reload",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: original excerpts automatically highlighted",
+      "status": "passed"
     },
     {
-      "name": "chatgpt: explicit Send reaches fixture button only",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: selected direction grows into next user and assistant branches",
+      "status": "passed"
     },
     {
-      "name": "claude: actual extension injection, selection pin and editable drawer",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: node click and Find original target exact source range",
+      "status": "passed"
     },
     {
-      "name": "claude: preview and insert-only draft never sends",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: streamed text updates without duplicate nodes",
+      "status": "passed"
     },
     {
-      "name": "claude: local storage survives reload",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: pause stops new candidates",
+      "status": "passed"
     },
     {
-      "name": "claude: explicit Send reaches fixture button only",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "chatgpt: local tree and paused setting survive refresh",
+      "status": "passed"
     },
     {
-      "name": "gemini: actual extension injection, selection pin and editable drawer",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "draft preview inserts only and sends no messages",
+      "status": "passed"
     },
     {
-      "name": "gemini: preview and insert-only draft never sends",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "export retains automatic excerpts and choices",
+      "status": "passed"
     },
     {
-      "name": "gemini: local storage survives reload",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "SPA route change does not ingest still-mounted previous conversation",
+      "status": "passed"
     },
     {
-      "name": "gemini: explicit Send reaches fixture button only",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "new route records only its own rendered messages",
+      "status": "passed"
     },
     {
-      "name": "manual node and user-assigned distinct color group",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "SPA restores saved tree from correct conversation",
+      "status": "passed"
     },
     {
-      "name": "rewriting the starting point retains a second version",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: first user plus four AI directions recorded automatically",
+      "status": "passed"
     },
     {
-      "name": "turn events remain visible on the map",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: exact LLM anchor, undecided candidates and no authorship inference",
+      "status": "passed"
     },
     {
-      "name": "uncertainty comparison previews selected nodes and cancel never sends",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: original excerpts automatically highlighted",
+      "status": "passed"
     },
     {
-      "name": "outline and map display the same retained nodes",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: selected direction grows into next user and assistant branches",
+      "status": "passed"
     },
     {
-      "name": "Markdown export preserves manual and pinned nodes",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: node click and Find original target exact source range",
+      "status": "passed"
     },
     {
-      "name": "PNG export renders actual graph and grid",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: streamed text updates without duplicate nodes",
+      "status": "passed"
     },
     {
-      "name": "different conversation isolated from saved tree",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: pause stops new candidates",
+      "status": "passed"
     },
     {
-      "name": "SPA route change restores the correct conversation without reload",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "claude: local tree and paused setting survive refresh",
+      "status": "passed"
     },
     {
-      "name": "unpinned readback can add another selected passage without a full-message save",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "gemini: first user plus four AI directions recorded automatically",
+      "status": "passed"
     },
     {
-      "name": "delete current local record removes its nodes and starting point",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "name": "gemini: exact LLM anchor, undecided candidates and no authorship inference",
+      "status": "passed"
+    },
+    {
+      "name": "gemini: original excerpts automatically highlighted",
+      "status": "passed"
+    },
+    {
+      "name": "gemini: selected direction grows into next user and assistant branches",
+      "status": "passed"
+    },
+    {
+      "name": "gemini: node click and Find original target exact source range",
+      "status": "passed"
+    },
+    {
+      "name": "gemini: streamed text updates without duplicate nodes",
+      "status": "passed"
+    },
+    {
+      "name": "gemini: pause stops new candidates",
+      "status": "passed"
+    },
+    {
+      "name": "gemini: local tree and paused setting survive refresh",
+      "status": "passed"
+    },
+    {
+      "name": "already-replaced SPA content is ingested after route poll",
+      "status": "passed"
+    },
+    {
+      "name": "repeated phrases retain distinct ranges in same message",
+      "status": "passed"
+    },
+    {
+      "name": "inactive conversation adds no excerpts until its tab becomes active",
+      "status": "passed"
+    },
+    {
+      "name": "floating panel stays above chat composer",
+      "status": "passed"
+    },
+    {
+      "name": "highlight click opens and locates its node",
+      "status": "passed"
+    },
+    {
+      "name": "delete clears local record and pauses re-creation",
+      "status": "passed"
+    },
+    {
+      "name": "same conversation in another tab shares its saved continuation choice on return",
+      "status": "passed"
     },
     {
       "name": "no page runtime errors",
-      "status": "passed",
-      "environment": "packaged extension on intercepted fixture URL"
+      "status": "passed"
     }
   ],
   "errors": [],
-  "scope": "Real unpacked extension loaded in isolated Chromium. Host pages are locally fulfilled fixtures, not authenticated production services."
+  "scope": "Unpacked extension in isolated Chromium on local fixtures; not production-provider coverage or participant outcomes."
 }

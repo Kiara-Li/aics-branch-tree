@@ -3,10 +3,11 @@ const assert=require('node:assert/strict');
 const vm=require('node:vm');
 const fs=require('node:fs');
 
-function worker(){
+function worker(activeId=7){
   const values=new Map();let listener;
   const chrome={
     runtime:{onInstalled:{addListener(){}},onMessage:{addListener(fn){listener=fn;}}},
+    tabs:{query:async()=>[{id:activeId}]},
     action:{onClicked:{addListener(){}}},
     storage:{local:{setAccessLevel:async()=>{},get:async key=>structuredClone({[key]:values.get(key)}),set:async entries=>{for(const [key,value] of Object.entries(entries))values.set(key,structuredClone(value));},remove:async key=>values.delete(key)}}
   };
@@ -34,4 +35,10 @@ test('a stale tab cannot resurrect a record after another tab deletes it',async(
 test('storage rejects unrelated hosts and keys belonging to another service',()=>{
   const w=worker();assert.equal(w.rejects({type:'load',key:'https://chatgpt.com/c/test'},{url:'https://unrelated.invalid'}),undefined);
   assert.equal(w.rejects({type:'load',key:'https://claude.ai/chat/test'},{url:'https://chatgpt.com/c/test'}),undefined);
+});
+
+
+test('recording gate checks only active tab identity without reading any tab URL or contents',async()=>{
+  assert.equal((await worker(7).request({type:'active'})).active,true);
+  assert.equal((await worker(8).request({type:'active'})).active,false);
 });

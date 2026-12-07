@@ -1,39 +1,26 @@
 # Validation and limits
 
-Date: December 7, 2026. Version: 0.1.0.
+December 7, 2026 · version 0.2.0
 
-## What was actually run
+## Technical checks
 
-- `npm run build`: generates a self-contained MV3 extension in `dist/`.
-- `npm test`: 16 core/background checks passed, covering branch inheritance and cycle prevention, root versions, optional classifications, overlapping/partial pin estimates, deletion, source/adaptation export, revision conflicts, stale-tab resurrection after deletion, origin isolation, and absence of network primitives in runtime source.
-- `npm run test:browser`: loads the actual unpacked extension into an isolated Chromium profile. Requests for the three host URLs are intercepted and served local fixtures; no real account or real AI conversation is used. All 24 browser checks passed with no recorded page runtime errors; the final [machine-readable result](technical-results.json) is saved alongside this document.
-- `npm run package`: creates `artifacts/branch-tree-0.1.0.zip` from `dist/`.
+- `npm test`: 23 core/background checks passed, including exact repeated excerpts, deduplication, pause/delete, user-choice preservation on revision, parent inheritance, storage conflicts and active-tab ID gating.
+- `npm run test:browser`: 37 checks passed with zero page runtime errors. The actual unpacked extension runs in isolated Chromium; host requests are intercepted local fixtures. Covers first-turn automatic capture/highlights, continuation, exact jumps, character-data updates/streaming deduplication, pause/refresh, exports, SPA old/new DOM timing, inactive-tab exclusion and deletion.
+- `node test/adapters.mjs`: targeted ChatGPT checks passed for legacy author attributes, `data-turn` containers, and English/Chinese author-heading layouts, plus duplicate hidden author labels and cached inactive conversations. Verifies automatic capture before opening the panel, five exact excerpts, correct parent links, undecided states and unset idea sources.
+- `npm run build` and `npm run package`: self-contained MV3 `dist/` and `artifacts/branch-tree-0.2.0.zip`; still only the `storage` permission.
 
-The browser checks exercise selection-to-pin, node editing, source/state controls, preview/insert-only/explicit send, reload persistence, manual nodes and colour groups, root revision, visible events, comparison/cancel, outline, MD/PNG export, conversation isolation, SPA routing, rereading and pinning a further passage, and deletion of the current local record.
+Machine-readable browser results are in [technical-results.json](technical-results.json). Screenshot scope is recorded in [SCREENSHOTS.md](SCREENSHOTS.md).
 
-## Screenshots
+## Production check
 
-Files in `images/` are **simulated examples used for technical testing**, not participant sessions or proof of research outcomes. The chat page visibly carries that label. More local screenshots are retained in `test/results/`, which is excluded from git.
+The already-installed extension in Kiara's Chrome profile was reloaded and showed version 0.2.0 and this repository's `dist/` path. Only the existing Branch record test conversation was used; no real test or summarization messages were sent. Initial live inspection showed the new frosted surface but no automatically matched messages, exposing a gap absent from the initial fixtures. Recording-status feedback and additional selectors were added during this iteration. After correcting hidden duplicate author labels (such as “你说：你”) and filtering cached inactive chats, the existing Rabbit Design Ideas conversation showed an automatic starting-point v1, highlighted excerpts, AI candidate cards and the correct conversation title. The live screenshot is `images/v0.2.0/04-chrome-gpt-auto-record.png`. This verifies this rendered conversation; future streaming/continuation and other live provider layouts remain covered by fixtures rather than a sent live test.
 
-## Not verified
+## Limits
 
-- Authenticated production ChatGPT, Claude and Gemini pages have not been exercised with the user's real accounts in this validation. The adapters use the known selectors; live websites may change. No real messages were sent.
-- No participant trial, effectiveness comparison, long-term memory result, creativity score, or agency/ownership improvement is claimed.
-- Cross-device sync, importing a database backup, mobile support, and native desktop/IDE integration are outside this version.
-- Automatic semantic grouping, authorship scoring, and an added model are deliberately absent.
-
-## Specific limitations
-
-- A message must be present in the page DOM for original-message lookup. Edited/regenerated/unloaded messages may be unavailable; the extension reports that instead of silently substituting another message.
-- A new unsent conversation uses a per-tab draft identity and migrates when a stable conversation URL appears. MD/PNG exports are readable records, not a full database restore format.
-- Pin estimates use sentence intersections, including partial selections. They are approximate and do not imply unread content.
-- Moving a node changes its position; changing its parent is an explicit editor action. This intentionally avoids conflating layout tidying with changing the recorded relationship.
-- Conflict handling preserves the newer stored record and warns that a stale local action was not saved. It does not merge simultaneous edits automatically.
-
-## Official implementation references
-
-- [Chrome's unpacked-extension loading instructions](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world).
-- [Storage API](https://developer.chrome.com/docs/extensions/reference/api/storage).
-- [Content scripts and isolated worlds](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts).
-
-Official documentation was checked on the validation date. These references describe platform capabilities; the checks above establish only the scope actually exercised here.
+- Local structural/text rules are not a semantic model. They can include generic headings or omit subtle themes; users can correct, reparent, set aside or delete candidates. Maximum 12 excerpts per message.
+- Only rendered messages in the active conversation are scanned. No history auto-loading or other-tab content reads; active-tab checking exchanges only tab identity. Provider selectors can change.
+- One active continuation parent; earlier choices remain visible. This is a user-set link, not an inferred causal relationship.
+- Original text needs to remain loaded and anchored. Edited/regenerated/unloaded text can become unavailable; repeated excerpts are never relocated by an arbitrary text search.
+- Pausing stops ingestion, including the panel-open backfill. Resume scans loaded content. Deletion retains a paused setting so it does not immediately regenerate.
+- MD/PNG are readable exports, not full database backups; no cloud sync, mobile or native app support.
+- No participant study, originality score, understanding assessment, creativity outcome or agency improvement is claimed.

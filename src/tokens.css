@@ -4,3 +4,13 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 .event-marker{cursor:pointer}.event-marker circle{fill:var(--ink)}.event-marker text{fill:var(--paper);font-size:10px}.event-marker:focus circle{stroke:var(--blue);stroke-width:3}
+/* Compact translucent surface; opaque cards keep excerpts readable. */
+:host{--panel-width:560px;--shadow:0 8px 30px #20272018}
+.handle{top:76px;bottom:auto;right:18px;height:34px;border:1px solid #d9ded5aa;border-radius:20px;background:#fafaf7d9;color:var(--ink);backdrop-filter:blur(16px)}
+.drawer{top:64px;bottom:auto;right:12px;width:min(560px,calc(100vw - 24px));height:590px;min-height:0;border-radius:12px;background:#fafaf7ad;backdrop-filter:blur(18px) saturate(115%);overflow:hidden}
+.resize{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:3}.resize::after{width:9px;transform:rotate(-45deg);margin:9px 0 0 5px}
+header{padding:10px 12px 8px}h1{font-size:16px}.modes,.toolbar{padding:6px 10px;gap:4px}.modes button,.toolbar button{font-size:11px;padding:4px 6px}
+.canvas{background-color:transparent}.graph{min-width:560px;width:100%;height:auto}.node.undecided .card{fill:white}.side{width:215px;padding:12px;background:#fffffff5}.side label{font-size:11px}.side textarea{min-height:50px}.follow{display:flex;align-items:center;gap:6px;color:var(--ink);font-weight:bold}.follow input{width:auto;margin:0}.legend{font-size:9px;max-height:42px;overflow:auto}.footer{font-size:9px}.continue-check{cursor:pointer}.continue-check:focus rect{stroke:#5c8fb6;stroke-width:3}.toast{top:115px;bottom:auto}
+@media(max-width:650px){.drawer{right:8px;width:calc(100vw - 16px)}.side{top:132px;bottom:46px;width:215px}.legend{display:none}}
+
+.conversation-label{display:block;max-width:330px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.route-loading{padding:20px}
