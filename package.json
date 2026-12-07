@@ -1,0 +1,15 @@
+{
+  "name": "branch-tree",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local, user-led map of choices in AI conversations",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.cjs",
+    "test:browser": "node test/browser.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

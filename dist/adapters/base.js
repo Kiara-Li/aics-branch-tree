@@ -1,0 +1,8 @@
+(function(g){'use strict';
+ const unique=items=>[...new Set(items)];
+ function normalizedText(text){return text.replace(/\u00a0/g,' ').replace(/\r\n/g,'\n').split('\n').map(line=>line.trimEnd()).join('\n').trim();}
+ function editorText(el){return el?.tagName==='TEXTAREA'?el.value:el?.innerText||'';}
+ function insert(el,text){if(!el)return false;el.focus();if(el.tagName==='TEXTAREA'){const setter=Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value').set;setter.call(el,text);el.dispatchEvent(new Event('input',{bubbles:true}));return el.value===text;}if(!el.isContentEditable)return false;const r=document.createRange();r.selectNodeContents(el);const s=window.getSelection();s.removeAllRanges();s.addRange(r);const ok=document.execCommand('insertText',false,text);if(!ok)return false;el.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertText',data:text}));return normalizedText(el.innerText)===normalizedText(text);}
+ function make(config){return {site:config.site,matches:u=>new URL(u).hostname===config.host,getConversationId:()=>g.BranchCore.canonicalUrl(location.href),getMessageElements:()=>unique(config.messages().filter(el=>!el.closest('#branch-tree-host'))),getMessageRole:config.role,getInputElement:config.input,getInputText(){return editorText(config.input());},insertText(text){return insert(config.input(),text);},clickSend(){const el=config.send();if(!el||el.disabled||el.getAttribute('aria-disabled')==='true')return false;el.click();return true;},getMessageId(el){const id=el.getAttribute('data-message-id')||el.id||null;if(!id)return null;return config.messages().filter(m=>(m.getAttribute('data-message-id')||m.id)===id).length===1?id:null;}};}
+ g.BranchAdapters={make,all:[]};
+})(globalThis);

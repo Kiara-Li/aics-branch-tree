@@ -1,0 +1,127 @@
+{
+  "at": "2026-12-07T21:30:24.621Z",
+  "tests": [
+    {
+      "name": "chatgpt: actual extension injection, selection pin and editable drawer",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "chatgpt: preview and insert-only draft never sends",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "chatgpt: local storage survives reload",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "chatgpt: explicit Send reaches fixture button only",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "claude: actual extension injection, selection pin and editable drawer",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "claude: preview and insert-only draft never sends",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "claude: local storage survives reload",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "claude: explicit Send reaches fixture button only",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "gemini: actual extension injection, selection pin and editable drawer",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "gemini: preview and insert-only draft never sends",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "gemini: local storage survives reload",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "gemini: explicit Send reaches fixture button only",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "manual node and user-assigned distinct color group",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "rewriting the starting point retains a second version",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "turn events remain visible on the map",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "uncertainty comparison previews selected nodes and cancel never sends",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "outline and map display the same retained nodes",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "Markdown export preserves manual and pinned nodes",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "PNG export renders actual graph and grid",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "different conversation isolated from saved tree",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "SPA route change restores the correct conversation without reload",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "unpinned readback can add another selected passage without a full-message save",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "delete current local record removes its nodes and starting point",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    },
+    {
+      "name": "no page runtime errors",
+      "status": "passed",
+      "environment": "packaged extension on intercepted fixture URL"
+    }
+  ],
+  "errors": [],
+  "scope": "Real unpacked extension loaded in isolated Chromium. Host pages are locally fulfilled fixtures, not authenticated production services."
+}
