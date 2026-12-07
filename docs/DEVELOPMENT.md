@@ -33,3 +33,10 @@ The developer sub-agent produced the first implementation. Its turn ended on a u
 ## Remaining research evidence
 
 Whether this record helps a student's next creative decision, and whether maintaining it becomes a burden, require real participant use. No such outcomes are claimed by the code or this development record.
+
+
+## Interface wording review
+
+Kiara requested functional labels and removal of promotional copy. Removed the tagline and replaced the headline with “Branch record / 分支记录”. Replaced “Bring outline” with “Attach outline” and “Unsure” with “Review directions”; made the unset source and keep-for-later states explicit. The root placeholder now describes the action available. Existing browser checks passed after the wording changes, and screenshots were regenerated.
+
+The layout remains the existing opaque drawer for this review. A less intrusive, partly transparent layer is a requested direction, not a completed redesign. Installation into the daily Chrome profile awaits the local-extension permission confirmation.
