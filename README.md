@@ -6,7 +6,7 @@ A local, editable record of choices during AI-assisted ideation. Project name is
 
 ## 安装到 Chrome
 
-1. 下载并解压 `artifacts/branch-tree-0.2.0.zip`。
+1. 下载并解压 `artifacts/branch-tree-0.2.1.zip`。
 2. 在 Chrome 地址栏打开 `chrome://extensions`。
 3. 打开右上角“开发者模式”，点击“加载已解压的扩展程序”。
 4. 选择解压后包含 `manifest.json` 的文件夹。
@@ -36,7 +36,7 @@ A local, editable record of choices during AI-assisted ideation. Project name is
 - **四种模式**：探索、附上大纲、拉回、整理方向。模板先预览，可编辑；“仅填入”不会发送，只有明确点击“发送”才尝试发送。
 - **导出**：MD 保存大纲、原文/改法、根版本和事件；PNG 保存图和网格。导出为记录，不是可导入的备份格式。
 - **删除**：记录设置中可删除当前对话的插件记录；不删除原聊天。删除前可自行导出。
-- **中英**：顶部切换语言，初始跟随浏览器语言。
+- **界面语言**：固定英文，刷新、自动记录和切换聊天不会改变界面语言。聊天原文及已保存的中英文节点保留原样。
 
 没有钉上的内容不等于没有读过。句数是粗略估计，不用于衡量理解、努力或创造力。来源可以不标，状态也可以一直未定。
 

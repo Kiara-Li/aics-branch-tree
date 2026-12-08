@@ -9,3 +9,7 @@ December 7, 2026. Screenshots are kept at `docs/images/v0.2.0/` for later proces
 Production screenshots may include the user's existing test dialogue. They are not participant records. Final acceptance screenshots and their observed actions are appended only after they are verified.
 
 4. `04-chrome-gpt-auto-record.png` — installed extension, existing Rabbit Design Ideas conversation after the GPT author-heading fix. Shows the matching conversation title, starting-point v1, AI candidate cards, original text highlights, a retained choice and the composer below the floating panel. No node was manually entered by the agent, and no new chat message was sent. DevTools was open during inspection. The visible choice is existing local user state, not an inferred adoption result.
+
+## 0.2.1 — December 8, 2026
+
+`images/v0.2.1/01-fixed-english.png` — the already-installed Chrome extension after updating to 0.2.1, in the existing Design Tips conversation. English panel controls and no language switch; chat content is preserved. This was the only new screenshot for the language hotfix. The focused regression used local fixtures and sent no real messages.

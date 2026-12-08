@@ -58,3 +58,8 @@ This revision used one agent. No thesis, papers or synced source files were chan
 Live GPT correction: its accessible author headings include extra hidden author text (e.g. “你说：你”), and old conversations can remain cached in the DOM. Match role-heading prefixes, require rendered headings, and reject hidden/inert containers. Added a regression fixture containing both an inactive cached conversation and the current conversation. The installed GPT test conversation subsequently populated automatically; screenshot 04 records that observation.
 
 Conversation scope confirmed by Kiara: “New chat” means a separate record, returning to an old chat restores it, and the same chat in multiple tabs shares its record. The UI clears the old workspace while switching, labels the current conversation, and refreshes the shared saved version on return.
+
+
+## 0.2.1 — fixed English interface, December 8, 2026
+
+Kiara reported controls switching between English and Chinese during use. The previous UI derived its language from each conversation's saved locale, so loading or refreshing a different session could change the interface. Per Kiara's preference for reliability, the UI now always selects English labels, the language toggle is removed, and new sessions no longer inherit the browser locale. Preview templates and export headings explicitly use English even for older Chinese-locale records. Existing conversation text, node content and choices are preserved. No additional features were added.

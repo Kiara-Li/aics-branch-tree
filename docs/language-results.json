@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-08T22:18:47.795Z",
+  "checks": [
+    "Chinese browser locale and old Chinese-locale record keep English controls",
+    "Chinese saved content stays intact",
+    "preview template remains English for a legacy Chinese-locale record",
+    "export headings are English and preserve Chinese node text",
+    "automatic capture during composer typing does not change language or send the draft",
+    "reload keeps English controls",
+    "switching to a new chat and back restores content without switching controls"
+  ],
+  "errors": [],
+  "scope": "Actual unpacked extension on isolated Chinese-locale browser with local fixtures; no real chat messages."
+}

@@ -24,3 +24,10 @@ The already-installed extension in Kiara's Chrome profile was reloaded and showe
 - Pausing stops ingestion, including the panel-open backfill. Resume scans loaded content. Deletion retains a paused setting so it does not immediately regenerate.
 - MD/PNG are readable exports, not full database backups; no cloud sync, mobile or native app support.
 - No participant study, originality score, understanding assessment, creativity outcome or agency improvement is claimed.
+
+
+## 0.2.1 language regression — December 8, 2026
+
+The interface is fixed to English; per-conversation locale no longer changes controls, preview-template language or export headings. `npm test` passed all 23 checks. `npm run test:language` passed seven focused checks in a Chinese-locale isolated browser with a seeded legacy Chinese-locale record: preserved Chinese node content, English controls/templates/exports, automatic capture during composer typing, refresh, and new-chat/old-chat routing. No full screenshot suite was rerun. Results: [language-results.json](language-results.json).
+
+The installed extension was reloaded in Kiara's Chrome profile and showed version 0.2.1. The existing test conversation showed Branch record, Pause recording and Starting point v1 in English, without a language toggle. One verification screenshot was saved at `images/v0.2.1/01-fixed-english.png`. No real chat message was sent.
