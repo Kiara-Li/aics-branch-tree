@@ -31,3 +31,14 @@ The already-installed extension in Kiara's Chrome profile was reloaded and showe
 The interface is fixed to English; per-conversation locale no longer changes controls, preview-template language or export headings. `npm test` passed all 23 checks. `npm run test:language` passed seven focused checks in a Chinese-locale isolated browser with a seeded legacy Chinese-locale record: preserved Chinese node content, English controls/templates/exports, automatic capture during composer typing, refresh, and new-chat/old-chat routing. No full screenshot suite was rerun. Results: [language-results.json](language-results.json).
 
 The installed extension was reloaded in Kiara's Chrome profile and showed version 0.2.1. The existing test conversation showed Branch record, Pause recording and Starting point v1 in English, without a language toggle. One verification screenshot was saved at `images/v0.2.1/01-fixed-english.png`. No real chat message was sent.
+
+
+## 0.3.0 continuous-route regression
+
+`npm test`: 28 checks passed. `npm run test:continuous`: 12 targeted checks passed, zero page runtime errors. This loads the actual extension into isolated Chromium on local fixtures; five conversation turns are simulated without submitting a real prompt. See [continuous-results.json](continuous-results.json). The test covers automatic opening, drag/position/open recovery, draft preview without commitment, sent-prompt continuation while the newest AI reply is streaming, exact user VR/game excerpts, formatted ideas across multiple body blocks, outside-click dismissal, third/fourth/fifth turns without checkbox clicks, and continued recording when collapsed.
+
+AI proposals now require bold/heading structure. Plain prose is no longer the fallback for assistant nodes. Unmentioned options are retained but faded as “Not continued”; this is an observation about the next prompt, not rejection, comprehension, originality or authorship. English stays fixed. The legacy UI tests were updated for the new default-open behavior.
+
+0.3.0 compatibility follow-up: five GPT layout checks and seven fixed-English checks also passed. The language fixture now waits for the isolated extension worker storage API before seeding its old record. No full historical screenshot suite was repeated.
+
+Installed-profile observation for 0.3.0: Chrome's extension details showed version 0.3.0 after reloading. The existing Design Future Interaction Game conversation was refreshed with an empty composer; its panel appeared without reopening, exposed the “Move Branch record” header, and showed “Auto: recording”. No new live message was sent; the complete five-turn sequence remains fixture-tested.

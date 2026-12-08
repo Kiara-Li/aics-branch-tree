@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T22:18:47.795Z",
+  "at": "2026-12-08T22:51:47.933Z",
   "checks": [
     "Chinese browser locale and old Chinese-locale record keep English controls",
     "Chinese saved content stays intact",

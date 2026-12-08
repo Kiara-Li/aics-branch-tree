@@ -63,3 +63,18 @@ Conversation scope confirmed by Kiara: “New chat” means a separate record, r
 ## 0.2.1 — fixed English interface, December 8, 2026
 
 Kiara reported controls switching between English and Chinese during use. The previous UI derived its language from each conversation's saved locale, so loading or refreshing a different session could change the interface. Per Kiara's preference for reliability, the UI now always selects English labels, the language toggle is removed, and new sessions no longer inherit the browser locale. Preview templates and export headings explicitly use English even for older Chinese-locale records. Existing conversation text, node content and choices are preserved. No additional features were added.
+
+
+## 0.3.0 — continuous prompt-led route recording
+
+Kiara's requested path now drives the interaction: copy a direction into the ordinary chat composer, send a follow-up about Invisible Interface / VR / 3D games, and continue through further AI replies without opening the plugin or checking nodes. Draft matches are temporary visual previews. Sent user messages connect matching prior AI directions; unmentioned siblings fade as “Not continued”, while their original text and user-set states remain. This is local phrase/term matching, not semantic interpretation or an assertion of adoption or disinterest. AI main-idea extraction now accepts only headings and bold text; user prompts can retain several subject phrases.
+
+Two continuation blockers were fixed: ChatGPT's global Stop button incorrectly blocked old/user messages as streaming, and only the first formatted block of a split assistant reply was read. Old completed turns no longer block new user prompts, and the common body of formatted blocks is scanned.
+
+The panel opens by default, drags by its header, remembers its position/open state for the tab session, and remains open across automatic updates and route changes. Explicit collapse still permits recording. Node details close on outside clicks. Automatic redraws defer while editing panel fields or dragging, preserving those interactions. Interface language stays English.
+
+Verification: 28 core/background checks and 12 targeted unpacked-extension browser checks. The local browser fixture follows five turns, with a simulated copy/paste draft, a posted Invisible Interface/VR prompt while AI is streaming, split reply blocks, Spatial audio, Directional sound cues, a later exercise, outside dismissal, drag/refresh, and recording while collapsed. No live test messages were sent.
+
+0.3.0 compatibility follow-up: five GPT layout checks and seven fixed-English checks also passed. The language fixture now waits for the isolated extension worker storage API before seeding its old record. No full historical screenshot suite was repeated.
+
+Installed version check: 0.3.0 was reloaded in the existing Kiara Chrome profile. The current test conversation had an empty composer before refresh; the refreshed page showed the default-open movable panel and recording status. The update preserves saved records and does not submit prompts.

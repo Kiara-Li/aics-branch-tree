@@ -14,3 +14,4 @@ header{padding:10px 12px 8px}h1{font-size:16px}.modes,.toolbar{padding:6px 10px;
 @media(max-width:650px){.drawer{right:8px;width:calc(100vw - 16px)}.side{top:132px;bottom:46px;width:215px}.legend{display:none}}
 
 .conversation-label{display:block;max-width:330px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.route-loading{padding:20px}
+header[data-panel-drag]{cursor:grab;touch-action:none;user-select:none}header[data-panel-drag]:active{cursor:grabbing}header[data-panel-drag] button{cursor:pointer}.node.not-continued,.node.not-main-idea{opacity:.28}.node.not-continued .card,.node.not-main-idea .card{stroke:#9ca396;fill:#f1f2ef}.edge.not-continued,.edge.not-main-idea{opacity:.2}.node.draft-preview .card{stroke:#5c8fb6;stroke-width:3;stroke-dasharray:6 3}.draft-reference{margin:0;padding:5px 12px;background:#eef4f9;font-size:11px}.draft-reference[hidden]{display:none}.context-status{padding:7px;background:#eff2eb;font-size:11px;margin:8px 0}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-08T22:47:29.131Z",
+  "checks": [
+    "panel opens automatically; only three formatted AI main ideas are recorded",
+    "panel can be dragged by its header",
+    "open state and panel position survive refresh",
+    "copy/paste draft previews a route without marking alternatives not continued",
+    "sent user prompt grows the selected route while the latest AI response is still streaming",
+    "all formatted body blocks are captured; VR and 3D games are preserved as user topics",
+    "clicking outside a node closes its details",
+    "third turn automatically follows Spatial audio and fades its unmentioned siblings",
+    "fourth turn continues without opening the panel again or clicking a branch checkbox",
+    "no real or simulated Send action is triggered by automatic recording",
+    "recording and continuation keep working while explicitly collapsed",
+    "explicit collapse survives refresh"
+  ],
+  "errors": [],
+  "scope": "Actual unpacked extension on local fixtures; copy/paste, streaming and five-turn conversation simulated without sending live messages."
+}

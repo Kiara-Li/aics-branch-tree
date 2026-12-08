@@ -13,3 +13,8 @@ Production screenshots may include the user's existing test dialogue. They are n
 ## 0.2.1 — December 8, 2026
 
 `images/v0.2.1/01-fixed-english.png` — the already-installed Chrome extension after updating to 0.2.1, in the existing Design Tips conversation. English panel controls and no language switch; chat content is preserved. This was the only new screenshot for the language hotfix. The focused regression used local fixtures and sent no real messages.
+
+## 0.3.0 continuous route
+
+- `images/v0.3.0/01-draft-reference.png`: local fixture, copied Invisible Interaction in the ordinary composer; dashed preview while other routes remain available before sending.
+- `images/v0.3.0/02-continuing-route.png`: local fixture after later sent turns, showing the automatically grown route. Panel was dragged during this test. These are technical examples, not participant outcomes.
